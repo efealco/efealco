@@ -1,5 +1,5 @@
 # Hi, I’m Efe Alco 
-Frontend Engineer building scalable, high-performance web applications.
+AI & Full-Stack Engineer building LLM-powered products and scalable, high-performance web applications.
 
 I focus on writing clean, maintainable code and designing systems that scale — not just components that work.
 
@@ -26,10 +26,11 @@ I focus on writing clean, maintainable code and designing systems that scale —
 
 | Project | What it shows | Links |
 |---|---|---|
-| **[DnD Kanban Board](https://github.com/efealco/DnD-Kanban-Board)** | Drag & drop, Zustand store with persistence, real-time cross-tab sync (BroadcastChannel), tested with Vitest | [Live demo](https://efealco.github.io/DnD-Kanban-Board/) · ![CI](https://github.com/efealco/DnD-Kanban-Board/actions/workflows/ci.yml/badge.svg) |
-| **[Analytics Dashboard](https://github.com/efealco/analytics-dashboard)** | Feature-Sliced Design, TanStack Query + Zustand state layers, MSW mocking, documented ADRs | [Live demo](https://efealco.github.io/analytics-dashboard/) · ![CI](https://github.com/efealco/analytics-dashboard/actions/workflows/ci.yml/badge.svg) |
-| **[Freelance Dashboard](https://github.com/efealco/freelance-dashboard)** | Next.js App Router, role-based auth, CRUD and a mock payment flow | [Live demo](https://efealco.github.io/freelance-dashboard/) · ![CI](https://github.com/efealco/freelance-dashboard/actions/workflows/ci.yml/badge.svg) |
-| **[TaskManager](https://github.com/efealco/taskmanager)** | Full-stack: Django REST + JWT + Celery, React Query frontend, Docker, 93% test coverage | ![CI](https://github.com/efealco/taskmanager/actions/workflows/ci.yml/badge.svg) |
+| **[Agent Trace Studio](https://github.com/efealco/agent-trace-studio)** | Replay, debug and compare Claude agent runs: animated swimlane graph, timeline with critical path, cost/cache analytics, run diff, a live in-browser agent with sandboxed tools, 3D landing | [Live demo](https://efealco.github.io/agent-trace-studio/) · ![CI](https://github.com/efealco/agent-trace-studio/actions/workflows/ci.yml/badge.svg) |
+| **[DnD Kanban Board](https://github.com/efealco/DnD-Kanban-Board)** | Natural-language command bar (Claude tool use with human approval), AI task breakdown, Zustand persistence, cross-tab sync | [Live demo](https://efealco.github.io/DnD-Kanban-Board/) · ![CI](https://github.com/efealco/DnD-Kanban-Board/actions/workflows/ci.yml/badge.svg) |
+| **[Analytics Dashboard](https://github.com/efealco/analytics-dashboard)** | Ask-your-data (structured outputs → charts), streaming AI insights, anomaly detection, evals, Feature-Sliced Design, ADRs | [Live demo](https://efealco.github.io/analytics-dashboard/) · ![CI](https://github.com/efealco/analytics-dashboard/actions/workflows/ci.yml/badge.svg) |
+| **[Freelance Dashboard](https://github.com/efealco/freelance-dashboard)** | Next.js, AI proposal writer, client assistant with tool-side authorization, token cost tracking | [Live demo](https://efealco.github.io/freelance-dashboard/) · ![CI](https://github.com/efealco/freelance-dashboard/actions/workflows/ci.yml/badge.svg) |
+| **[TaskManager](https://github.com/efealco/taskmanager)** | Full-stack AI: Django + Claude service layer, SSE streaming, Celery triage agent with human approval, MCP server, evals, 97% coverage | ![CI](https://github.com/efealco/taskmanager/actions/workflows/ci.yml/badge.svg) |
 | **[Portfolio](https://github.com/efealco/efealco.github.io)** | Interactive, animation-driven site (Three.js, GSAP, WebGL) | [efealco.tech](https://efealco.tech) |
 
 ## Let’s talk about

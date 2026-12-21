@@ -18,6 +18,7 @@ I focus on writing clean, maintainable code and designing systems that scale —
 
 ## Current Focus
 - Building production-grade frontend architectures  
+- AI-assisted products with the Claude API (structured outputs, tool use, evals)  
 - Real-time applications & data synchronization  
 - Advanced animations (GSAP, Framer Motion)  
 - Performance optimization at scale  
@@ -26,6 +27,7 @@ I focus on writing clean, maintainable code and designing systems that scale —
 
 | Project | What it shows | Links |
 |---|---|---|
+| **[Beacon Desk](https://github.com/efealco/beacon-desk)** | AI-assisted multi-tenant helpdesk whose full backend (Hono API, use cases, PostgreSQL via PGlite) runs in the browser: SLA timers, Claude triage and reply drafts with citations, analytics, audit log, hexagonal architecture, 480+ tests | [Live demo](https://efealco.github.io/beacon-desk/) · ![CI](https://github.com/efealco/beacon-desk/actions/workflows/ci.yml/badge.svg) |
 | **[Agent Trace Studio](https://github.com/efealco/agent-trace-studio)** | Replay, debug and compare Claude agent runs: animated swimlane graph, timeline with critical path, cost/cache analytics, run diff, a live in-browser agent with sandboxed tools, 3D landing | [Live demo](https://efealco.github.io/agent-trace-studio/) · ![CI](https://github.com/efealco/agent-trace-studio/actions/workflows/ci.yml/badge.svg) |
 | **[DnD Kanban Board](https://github.com/efealco/DnD-Kanban-Board)** | Natural-language command bar (Claude tool use with human approval), AI task breakdown, Zustand persistence, cross-tab sync | [Live demo](https://efealco.github.io/DnD-Kanban-Board/) · ![CI](https://github.com/efealco/DnD-Kanban-Board/actions/workflows/ci.yml/badge.svg) |
 | **[Analytics Dashboard](https://github.com/efealco/analytics-dashboard)** | Ask-your-data (structured outputs → charts), streaming AI insights, anomaly detection, evals, Feature-Sliced Design, ADRs | [Live demo](https://efealco.github.io/analytics-dashboard/) · ![CI](https://github.com/efealco/analytics-dashboard/actions/workflows/ci.yml/badge.svg) |
